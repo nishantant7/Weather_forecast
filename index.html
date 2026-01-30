@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Forecast</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="overlay"></div>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <header>
+    <h1 class="title">
+      <span>W</span><span>e</span><span>a</span><span>t</span><span>h</span><span>e</span><span>r</span>
+      <span> </span>
+      <span>F</span><span>o</span><span>r</span><span>e</span><span>c</span><span>a</span><span>s</span><span>t</span>
+    </h1>
+
+    <div class="header-actions">
+      <input id="search" type="text" placeholder="Search city..." />
+      <button id="addCity">➕</button>
+    </div>
+  </header>
+
+  <!-- CITY CARDS -->
+  <section class="cities" id="cities">
+    <div class="city-card" data-city="Delhi">Delhi</div>
+    <div class="city-card" data-city="Mumbai">Mumbai</div>
+    <div class="city-card" data-city="London">London</div>
+    <div class="city-card" data-city="Paris">Paris</div>
+  </section>
+
+  <!-- WEATHER -->
+  <section class="weather">
+    <h2 id="city">--</h2>
+    <div class="temp" id="temp">--°C</div>
+    <p id="desc">---</p>
+
+    <div class="extra">
+      <span>💧 <span id="humidity">--</span>%</span>
+      <span>💨 <span id="wind">--</span> km/h</span>
+    </div>
+  </section>
+
+  <!-- FORECAST -->
+  <section class="forecast" id="forecast"></section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

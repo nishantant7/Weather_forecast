@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  transition: background-image 0.8s ease-in-out;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: -1;
+}
+
+.app {
+  max-width: 1000px;
+  margin: auto;
+  padding: 1rem;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+}
+
+.header-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+header input {
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  width: 220px;
+}
+
+#addCity {
+  font-size: 20px;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  border: none;
+  cursor: pointer;
+}
+
+/* TITLE LETTER ANIMATION */
+.title span {
+  display: inline-block;
+  transition: transform 0.3s ease;
+  cursor: default;
+}
+
+.title span:hover {
+  transform: translateY(-10px) rotate(5deg);
+}
+
+/* CITY CARDS */
+.cities {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.city-card {
+  background: rgba(255,255,255,0.2);
+  padding: 1.3rem;
+  border-radius: 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.city-card:hover {
+  background: rgba(255,255,255,0.4);
+  transform: scale(1.05);
+}
+
+/* WEATHER */
+.weather {
+  text-align: center;
+}
+
+.temp {
+  font-size: 3rem;
+}
+
+.extra {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* FORECAST */
+.forecast {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 1rem;
+}
+
+.forecast div {
+  background: rgba(255,255,255,0.2);
+  padding: 1rem;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .extra {
+    flex-direction: column;
+  }
+}
